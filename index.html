@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://stryde.buenoworks.app/">
 <link rel="icon" href="/logo.png">
 <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=launch">
 <script>document.documentElement.classList.add('js')</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XP8HQCZ71S"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XP8HQCZ71S');document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="play.google.com"],a[href^="/play"],a[href^="intent:"]');if(a)gtag('event','click_get_app',{link_url:a.href.slice(0,100)})});</script>
 </head><body>
@@ -27,14 +27,14 @@
   <div class="toast" id="toast" aria-live="polite"></div>
   <div class="pitch">
     <h1 id="h1">Run a loop.<br><em>Own the land</em> inside it.</h1>
-    <p class="lede">Stryde turns your runs into territory. Close a loop and the streets inside are yours, until someone takes them back. <b>Launching Saturday 7 November.</b></p>
-    <a class="play" href="https://play.google.com/store/apps/details?id=io.stepearn.step_earn&amp;utm_source=website&amp;utm_campaign=prereg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6 13.6 12l-9.4 9.4c-.4-.2-.7-.7-.7-1.3V3.9c0-.6.3-1.1.7-1.3Zm10.7 8.1 2.6-2.6 3.2 1.8c.9.5.9 1.8 0 2.3l-3.2 1.8-2.6-2.6v-.7Zm-.7 1.3 2.4 2.4-11 6.3 8.6-8.7Zm0-1.3L5.6 2.1l11 6.3-2.4 2.6Z"/></svg><span><small>Pre-register on</small>Google Play</span></a>
+    <p class="lede">Stryde turns your runs into territory. Close a loop and the streets inside are yours, until someone takes them back. <b>Free on Google Play.</b></p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=io.stepearn.step_earn&amp;utm_source=website&amp;utm_campaign=site" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6 13.6 12l-9.4 9.4c-.4-.2-.7-.7-.7-1.3V3.9c0-.6.3-1.1.7-1.3Zm10.7 8.1 2.6-2.6 3.2 1.8c.9.5.9 1.8 0 2.3l-3.2 1.8-2.6-2.6v-.7Zm-.7 1.3 2.4 2.4-11 6.3 8.6-8.7Zm0-1.3L5.6 2.1l11 6.3-2.4 2.6Z"/></svg><span><small>Get it on</small>Google Play</span></a>
     <form class="join" data-source="stryde-hero" novalidate>
       <label class="sr-only" for="email1">Email address</label>
       <input id="email1" type="email" name="email" placeholder="you@email.com" autocomplete="email" required>
       <input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <fieldset class="os"><legend class="sr-only">Your phone</legend><label><input type="radio" name="os" value="iphone" checked>iPhone</label><label><input type="radio" name="os" value="android">Android</label></fieldset>
-      <button type="submit">Get early access</button>
+      <input type="hidden" name="os" value="iphone">
+      <button type="submit">Tell me on iPhone</button>
     </form>
     <p class="join-note" aria-live="polite">On iPhone? Leave your email: we’ll tell you when Stryde reaches the App Store.</p>
   </div>
@@ -104,12 +104,12 @@
       <label class="sr-only" for="email2">Email address</label>
       <input id="email2" type="email" name="email" placeholder="you@email.com" autocomplete="email" required>
       <input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <fieldset class="os"><legend class="sr-only">Your phone</legend><label><input type="radio" name="os" value="iphone" checked>iPhone</label><label><input type="radio" name="os" value="android">Android</label></fieldset>
-      <button type="submit">Get early access</button>
+      <input type="hidden" name="os" value="iphone">
+      <button type="submit">Tell me on iPhone</button>
     </form>
-    <p class="join-note" aria-live="polite"></p>
-    <a class="play" href="https://play.google.com/store/apps/details?id=io.stepearn.step_earn&amp;utm_source=website&amp;utm_campaign=prereg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6 13.6 12l-9.4 9.4c-.4-.2-.7-.7-.7-1.3V3.9c0-.6.3-1.1.7-1.3Zm10.7 8.1 2.6-2.6 3.2 1.8c.9.5.9 1.8 0 2.3l-3.2 1.8-2.6-2.6v-.7Zm-.7 1.3 2.4 2.4-11 6.3 8.6-8.7Zm0-1.3L5.6 2.1l11 6.3-2.4 2.6Z"/></svg><span><small>Pre-register on</small>Google Play</span></a>
-    <p class="soon">Stryde launches Saturday 7 November. Made by <a href="https://buenoworks.app">Bueno Works</a>.</p>
+    <p class="join-note" aria-live="polite">On iPhone? One email when Stryde reaches the App Store.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=io.stepearn.step_earn&amp;utm_source=website&amp;utm_campaign=site" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6 13.6 12l-9.4 9.4c-.4-.2-.7-.7-.7-1.3V3.9c0-.6.3-1.1.7-1.3Zm10.7 8.1 2.6-2.6 3.2 1.8c.9.5.9 1.8 0 2.3l-3.2 1.8-2.6-2.6v-.7Zm-.7 1.3 2.4 2.4-11 6.3 8.6-8.7Zm0-1.3L5.6 2.1l11 6.3-2.4 2.6Z"/></svg><span><small>Get it on</small>Google Play</span></a>
+    <p class="soon">Free on Google Play for Android. iPhone is on the way. Made by <a href="https://buenoworks.app">Bueno Works</a>.</p>
   </div>
 </section>
 </main>
@@ -120,5 +120,5 @@
 </footer>
 
 <script src="/config.js"></script>
-<script src="/app.js"></script>
+<script src="/app.js?v=launch"></script>
 </body></html>
